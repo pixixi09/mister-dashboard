@@ -287,7 +287,7 @@
     "media": 7,
     "clausula": null,
     "id_team": 1,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       7,
       7,
@@ -309,9 +309,9 @@
     "tarjetas": 0,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Lesión muscular",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -944,7 +944,7 @@
     "owner_name": "Ridaura",
     "owner_balance": null,
     "en_mercado": true,
-    "market_id": 20052984176,
+    "market_id": 20060624349,
     "market_price": 2591000,
     "last_gameweek": 15,
     "puntos_ultimos_3": 12.0,
@@ -1055,7 +1055,7 @@
     "media": 2,
     "clausula": null,
     "id_team": 1,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -1075,12 +1075,8 @@
     "partidos": 1,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -1124,7 +1120,7 @@
     "media": 3.4,
     "clausula": 2563500,
     "id_team": 1,
-    "status": "five",
+    "status": null,
     "streak": [
       "-",
       4,
@@ -1144,12 +1140,8 @@
     "partidos": 12,
     "goles": 0,
     "tarjetas": 5,
-    "lesionado": true,
-    "lesion": {
-      "category": "five",
-      "description": "Acumulación de tarjetas",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": 14606099,
     "owner_name": "Abilio",
     "owner_balance": null,
@@ -1362,7 +1354,7 @@
     "owner_name": "Oscar",
     "owner_balance": null,
     "en_mercado": true,
-    "market_id": 20056396937,
+    "market_id": 20060581106,
     "market_price": 6497000,
     "last_gameweek": 15,
     "puntos_ultimos_3": 14.0,
@@ -1819,7 +1811,7 @@
     "media": 1.3,
     "clausula": null,
     "id_team": 1,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       0,
       "-",
@@ -1841,9 +1833,9 @@
     "tarjetas": 0,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Lesión en los isquiotibiales",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -2374,7 +2366,7 @@
     "media": 3,
     "clausula": null,
     "id_team": 2,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -2394,12 +2386,8 @@
     "partidos": 1,
     "goles": 0,
     "tarjetas": 1,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -3337,7 +3325,7 @@
     "media": 1.7,
     "clausula": null,
     "id_team": 2,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       "-",
       "-",
@@ -3359,9 +3347,9 @@
     "tarjetas": 2,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Esguince de rodilla",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -3408,7 +3396,7 @@
     "media": 1.4,
     "clausula": null,
     "id_team": 2,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       -1,
       3,
@@ -3430,9 +3418,9 @@
     "tarjetas": 1,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Lesión de gemelo",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -3895,7 +3883,7 @@
     "media": 3.4,
     "clausula": null,
     "id_team": 3,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       4,
       "-",
@@ -3917,9 +3905,9 @@
     "tarjetas": 0,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Molestias",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -4738,7 +4726,7 @@
     "media": 4.3,
     "clausula": null,
     "id_team": 3,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       4,
       4,
@@ -4760,9 +4748,9 @@
     "tarjetas": 2,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Molestias",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -5087,7 +5075,7 @@
     "media": 2.5,
     "clausula": null,
     "id_team": 3,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       "-",
       "-",
@@ -5109,9 +5097,9 @@
     "tarjetas": 0,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Molestias",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -5780,8 +5768,8 @@
     "equipo": "Betis",
     "posicion": "DEF",
     "valor": 7974000,
-    "puntos_totales": 44,
-    "media": 3.4,
+    "puntos_totales": 46,
+    "media": 3.5,
     "clausula": null,
     "id_team": 4,
     "status": null,
@@ -5790,9 +5778,9 @@
       5,
       3,
       0,
-      4
+      6
     ],
-    "streak_sum": 17,
+    "streak_sum": 19,
     "isFavorite": 0,
     "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/27520.png?version=20251003183837",
     "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/4.png?version=",
@@ -5813,8 +5801,8 @@
     "market_id": null,
     "market_price": 7974000,
     "last_gameweek": 15,
-    "puntos_ultimos_3": 7.0,
-    "media_ultimos_3": 2.33,
+    "puntos_ultimos_3": 9.0,
+    "media_ultimos_3": 3.0,
     "jornadas_ultimos_3": [
       13,
       14,
@@ -5839,7 +5827,7 @@
     "valor_minimo_historico": 160000.0,
     "fecha_valor_minimo": "11 dic 2025",
     "distancia_max_pct": -14.73,
-    "rentabilidad_valor": 5.52,
+    "rentabilidad_valor": 5.77,
     "rentabilidad_clausula": null
   },
   {
@@ -6090,7 +6078,7 @@
     "owner_name": "Pixixi",
     "owner_balance": null,
     "en_mercado": true,
-    "market_id": 20052983895,
+    "market_id": 20060598664,
     "market_price": 12898000,
     "last_gameweek": 15,
     "puntos_ultimos_3": 11.0,
@@ -6408,7 +6396,7 @@
     "media": 3,
     "clausula": null,
     "id_team": 4,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       "-",
       "-",
@@ -6430,9 +6418,9 @@
     "tarjetas": 0,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Molestias",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -6482,7 +6470,7 @@
     "media": 0,
     "clausula": null,
     "id_team": 4,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -6502,12 +6490,8 @@
     "partidos": 0,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -6548,8 +6532,8 @@
     "equipo": "Betis",
     "posicion": "MED",
     "valor": 15342000,
-    "puntos_totales": 81,
-    "media": 5.8,
+    "puntos_totales": 82,
+    "media": 5.9,
     "clausula": 23013000,
     "id_team": 4,
     "status": null,
@@ -6558,9 +6542,9 @@
       8,
       5,
       5,
-      13
+      14
     ],
-    "streak_sum": 37,
+    "streak_sum": 38,
     "isFavorite": 0,
     "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/340.png?version=20251003194510",
     "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/4.png?version=",
@@ -6581,8 +6565,8 @@
     "market_id": null,
     "market_price": 15342000,
     "last_gameweek": 15,
-    "puntos_ultimos_3": 23.0,
-    "media_ultimos_3": 7.67,
+    "puntos_ultimos_3": 24.0,
+    "media_ultimos_3": 8.0,
     "jornadas_ultimos_3": [
       13,
       14,
@@ -6607,8 +6591,8 @@
     "valor_minimo_historico": 6927000.0,
     "fecha_valor_minimo": "21 mar 2026",
     "distancia_max_pct": 0.0,
-    "rentabilidad_valor": 5.28,
-    "rentabilidad_clausula": 3.52
+    "rentabilidad_valor": 5.34,
+    "rentabilidad_clausula": 3.56
   },
   {
     "id": 5515298,
@@ -6622,7 +6606,7 @@
     "media": 4,
     "clausula": null,
     "id_team": 4,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       4,
@@ -6642,12 +6626,8 @@
     "partidos": 3,
     "goles": 1,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -6759,8 +6739,8 @@
     "equipo": "Betis",
     "posicion": "MED",
     "valor": 1508000,
-    "puntos_totales": 50,
-    "media": 3.3,
+    "puntos_totales": 51,
+    "media": 3.4,
     "clausula": 2262000,
     "id_team": 4,
     "status": null,
@@ -6769,9 +6749,9 @@
       2,
       2,
       2,
-      10
+      11
     ],
-    "streak_sum": 18,
+    "streak_sum": 19,
     "isFavorite": 0,
     "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/64562.png?version=20250804175940",
     "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/4.png?version=",
@@ -6792,8 +6772,8 @@
     "market_id": null,
     "market_price": 1508000,
     "last_gameweek": 15,
-    "puntos_ultimos_3": 14.0,
-    "media_ultimos_3": 4.67,
+    "puntos_ultimos_3": 15.0,
+    "media_ultimos_3": 5.0,
     "jornadas_ultimos_3": [
       13,
       14,
@@ -6818,8 +6798,8 @@
     "valor_minimo_historico": 160000.0,
     "fecha_valor_minimo": "19 mar 2026",
     "distancia_max_pct": -70.19,
-    "rentabilidad_valor": 33.16,
-    "rentabilidad_clausula": 22.1
+    "rentabilidad_valor": 33.82,
+    "rentabilidad_clausula": 22.55
   },
   {
     "id": 557,
@@ -6829,8 +6809,8 @@
     "equipo": "Betis",
     "posicion": "MED",
     "valor": 13017000,
-    "puntos_totales": 59,
-    "media": 4.2,
+    "puntos_totales": 60,
+    "media": 4.3,
     "clausula": null,
     "id_team": 4,
     "status": null,
@@ -6839,9 +6819,9 @@
       6,
       3,
       2,
-      5
+      6
     ],
-    "streak_sum": 27,
+    "streak_sum": 28,
     "isFavorite": 0,
     "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/557.png?version=20260323155521",
     "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/4.png?version=",
@@ -6862,8 +6842,8 @@
     "market_id": null,
     "market_price": 13017000,
     "last_gameweek": 15,
-    "puntos_ultimos_3": 10.0,
-    "media_ultimos_3": 3.33,
+    "puntos_ultimos_3": 11.0,
+    "media_ultimos_3": 3.67,
     "jornadas_ultimos_3": [
       13,
       14,
@@ -6888,7 +6868,7 @@
     "valor_minimo_historico": 11688000.0,
     "fecha_valor_minimo": "31 oct 2026",
     "distancia_max_pct": -37.07,
-    "rentabilidad_valor": 4.53,
+    "rentabilidad_valor": 4.61,
     "rentabilidad_clausula": null
   },
   {
@@ -7383,7 +7363,7 @@
     "media": 0,
     "clausula": null,
     "id_team": 5,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -7403,12 +7383,8 @@
     "partidos": 0,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -7453,7 +7429,7 @@
     "media": -1,
     "clausula": null,
     "id_team": 5,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -7473,12 +7449,8 @@
     "partidos": 1,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -8423,7 +8395,7 @@
     "media": 4,
     "clausula": null,
     "id_team": 5,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       1,
       2,
@@ -8445,9 +8417,9 @@
     "tarjetas": 0,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Elongación en el recto anterior",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -8634,7 +8606,7 @@
     "media": 5,
     "clausula": null,
     "id_team": 5,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       "-",
       "-",
@@ -8656,9 +8628,9 @@
     "tarjetas": 0,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Lesión de rodilla",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -8985,7 +8957,7 @@
     "media": 3,
     "clausula": null,
     "id_team": 5,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       2,
       4,
@@ -9007,9 +8979,9 @@
     "tarjetas": 0,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Lesión en los isquiotibiales",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -9195,7 +9167,7 @@
     "media": 0,
     "clausula": null,
     "id_team": 6,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -9215,12 +9187,8 @@
     "partidos": 0,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -9531,7 +9499,7 @@
     "media": 3,
     "clausula": null,
     "id_team": 6,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       "-",
       "-",
@@ -9553,9 +9521,9 @@
     "tarjetas": 1,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Lesión muscular",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -9602,7 +9570,7 @@
     "media": 0,
     "clausula": null,
     "id_team": 6,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -9622,12 +9590,8 @@
     "partidos": 0,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -10368,7 +10332,7 @@
     "owner_name": "Pixixi",
     "owner_balance": null,
     "en_mercado": true,
-    "market_id": 20056418684,
+    "market_id": 20060598580,
     "market_price": 1736000,
     "last_gameweek": 15,
     "puntos_ultimos_3": 10.0,
@@ -10479,7 +10443,7 @@
     "media": 0,
     "clausula": null,
     "id_team": 6,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       "-",
       "-",
@@ -10501,9 +10465,9 @@
     "tarjetas": 0,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Lesión en el sóleo",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -10613,7 +10577,7 @@
     "media": 0,
     "clausula": null,
     "id_team": 6,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -10633,12 +10597,8 @@
     "partidos": 0,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -10814,7 +10774,7 @@
     "media": 0.5,
     "clausula": null,
     "id_team": 6,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -10834,12 +10794,8 @@
     "partidos": 2,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -11361,7 +11317,7 @@
     "media": 2,
     "clausula": null,
     "id_team": 8,
-    "status": "other",
+    "status": null,
     "streak": [
       3,
       "-",
@@ -11381,12 +11337,8 @@
     "partidos": 2,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -11501,7 +11453,7 @@
     "media": 3.1,
     "clausula": null,
     "id_team": 8,
-    "status": null,
+    "status": "red",
     "streak": [
       5,
       7,
@@ -11521,8 +11473,12 @@
     "partidos": 14,
     "goles": 0,
     "tarjetas": 4,
-    "lesionado": false,
-    "lesion": null,
+    "lesionado": true,
+    "lesion": {
+      "category": "red",
+      "description": "Roja directa",
+      "duration": "Baja esta jornada"
+    },
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -11638,7 +11594,7 @@
     "media": 3.3,
     "clausula": 1651666.5,
     "id_team": 8,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       5,
       "-",
@@ -11660,9 +11616,9 @@
     "tarjetas": 5,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Molestias",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": 14606099,
     "owner_name": "Abilio",
@@ -12539,7 +12495,7 @@
     "media": 2.2,
     "clausula": null,
     "id_team": 8,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       "-",
       "-",
@@ -12561,9 +12517,9 @@
     "tarjetas": 3,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Molestias",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -12613,7 +12569,7 @@
     "media": 3,
     "clausula": null,
     "id_team": 8,
-    "status": "other",
+    "status": null,
     "streak": [
       3,
       "-",
@@ -12633,12 +12589,8 @@
     "partidos": 1,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -12752,7 +12704,7 @@
     "media": 0,
     "clausula": null,
     "id_team": 8,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       "-",
       "-",
@@ -12774,9 +12726,9 @@
     "tarjetas": 0,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Rotura del tendón bíceps femoral",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -13165,7 +13117,7 @@
     "media": 1.8,
     "clausula": null,
     "id_team": 9,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -13185,12 +13137,8 @@
     "partidos": 4,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -13306,7 +13254,7 @@
     "media": 1,
     "clausula": null,
     "id_team": 9,
-    "status": "other",
+    "status": null,
     "streak": [
       5,
       3,
@@ -13326,12 +13274,8 @@
     "partidos": 12,
     "goles": 0,
     "tarjetas": 6,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -13380,7 +13324,7 @@
     "media": 2.3,
     "clausula": null,
     "id_team": 9,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       4,
       1,
@@ -13402,9 +13346,9 @@
     "tarjetas": 2,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Lesión muscular",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -13524,7 +13468,7 @@
     "media": 2,
     "clausula": null,
     "id_team": 9,
-    "status": "other",
+    "status": null,
     "streak": [
       2,
       "-",
@@ -13544,12 +13488,8 @@
     "partidos": 5,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -13665,7 +13605,7 @@
     "media": 0.2,
     "clausula": null,
     "id_team": 9,
-    "status": "other",
+    "status": null,
     "streak": [
       1,
       1,
@@ -13685,12 +13625,8 @@
     "partidos": 9,
     "goles": 0,
     "tarjetas": 3,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -13806,7 +13742,7 @@
     "media": 2.2,
     "clausula": null,
     "id_team": 9,
-    "status": null,
+    "status": "double",
     "streak": [
       7,
       5,
@@ -13826,8 +13762,12 @@
     "partidos": 11,
     "goles": 0,
     "tarjetas": 4,
-    "lesionado": false,
-    "lesion": null,
+    "lesionado": true,
+    "lesion": {
+      "category": "double",
+      "description": "Doble tarjeta",
+      "duration": "Baja esta jornada"
+    },
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -14214,7 +14154,7 @@
     "media": 1,
     "clausula": null,
     "id_team": 9,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -14234,12 +14174,8 @@
     "partidos": 2,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -14832,7 +14768,7 @@
     "media": 0,
     "clausula": null,
     "id_team": 12,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -14852,12 +14788,8 @@
     "partidos": 0,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -15039,7 +14971,7 @@
     "media": 0,
     "clausula": null,
     "id_team": 12,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -15059,12 +14991,8 @@
     "partidos": 0,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -16547,7 +16475,7 @@
     "media": 0.6,
     "clausula": null,
     "id_team": 13,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       2,
       -5,
@@ -16569,9 +16497,9 @@
     "tarjetas": 3,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Molestias",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -16618,7 +16546,7 @@
     "media": 0.5,
     "clausula": null,
     "id_team": 13,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       1,
@@ -16638,12 +16566,8 @@
     "partidos": 2,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -17163,7 +17087,7 @@
     "media": 0,
     "clausula": null,
     "id_team": 13,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -17183,12 +17107,8 @@
     "partidos": 1,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -17370,7 +17290,7 @@
     "media": 3.7,
     "clausula": null,
     "id_team": 13,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       3,
       9,
@@ -17392,9 +17312,9 @@
     "tarjetas": 3,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Lesión en los isquiotibiales",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -18248,7 +18168,7 @@
     "media": 2.7,
     "clausula": null,
     "id_team": 13,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -18268,12 +18188,8 @@
     "partidos": 3,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -19088,7 +19004,7 @@
     "media": 2.8,
     "clausula": null,
     "id_team": 14,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       7,
       3,
@@ -19110,9 +19026,9 @@
     "tarjetas": 0,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Molestias",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -19735,7 +19651,7 @@
     "owner_name": "Ridaura",
     "owner_balance": null,
     "en_mercado": true,
-    "market_id": 20052993374,
+    "market_id": 20060624363,
     "market_price": 3576000,
     "last_gameweek": 15,
     "puntos_ultimos_3": 16.0,
@@ -19914,7 +19830,7 @@
     "media": 0,
     "clausula": 1000000,
     "id_team": 14,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -19934,12 +19850,8 @@
     "partidos": 0,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": 14606099,
     "owner_name": "Abilio",
     "owner_balance": null,
@@ -20194,7 +20106,7 @@
     "media": 0,
     "clausula": null,
     "id_team": 14,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -20214,12 +20126,8 @@
     "partidos": 0,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -20261,7 +20169,7 @@
     "media": 6.6,
     "clausula": null,
     "id_team": 14,
-    "status": "five",
+    "status": null,
     "streak": [
       7,
       2,
@@ -20281,12 +20189,8 @@
     "partidos": 14,
     "goles": 7,
     "tarjetas": 5,
-    "lesionado": true,
-    "lesion": {
-      "category": "five",
-      "description": "Acumulación de tarjetas",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -20885,7 +20789,7 @@
     "media": 3.9,
     "clausula": null,
     "id_team": 15,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       6,
       4,
@@ -20907,9 +20811,9 @@
     "tarjetas": 5,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Lesión en el sóleo",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -21023,7 +20927,7 @@
     "media": 0,
     "clausula": null,
     "id_team": 15,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       "-",
       "-",
@@ -21045,9 +20949,9 @@
     "tarjetas": 0,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Operado de la tibia",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -21233,7 +21137,7 @@
     "media": 3.1,
     "clausula": null,
     "id_team": 15,
-    "status": null,
+    "status": "red",
     "streak": [
       3,
       "-",
@@ -21253,8 +21157,12 @@
     "partidos": 11,
     "goles": 0,
     "tarjetas": 4,
-    "lesionado": false,
-    "lesion": null,
+    "lesionado": true,
+    "lesion": {
+      "category": "red",
+      "description": "Roja directa",
+      "duration": "Baja esta jornada"
+    },
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -21650,7 +21558,7 @@
     "media": 7.5,
     "clausula": null,
     "id_team": 15,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -21670,12 +21578,8 @@
     "partidos": 2,
     "goles": 1,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -22828,7 +22732,7 @@
     "media": 2.7,
     "clausula": null,
     "id_team": 16,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -22848,12 +22752,8 @@
     "partidos": 3,
     "goles": 0,
     "tarjetas": 1,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -23036,7 +22936,7 @@
     "media": 3,
     "clausula": null,
     "id_team": 16,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -23056,12 +22956,8 @@
     "partidos": 5,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -23738,7 +23634,7 @@
     "media": 3.4,
     "clausula": null,
     "id_team": 16,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       "-",
       "-",
@@ -23760,9 +23656,9 @@
     "tarjetas": 4,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Lesión en el sóleo",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -25815,7 +25711,7 @@
     "media": 0,
     "clausula": null,
     "id_team": 19,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -25835,12 +25731,8 @@
     "partidos": 0,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -26226,7 +26118,7 @@
     "media": 2,
     "clausula": null,
     "id_team": 19,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -26246,12 +26138,8 @@
     "partidos": 2,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -26296,7 +26184,7 @@
     "media": 1.2,
     "clausula": null,
     "id_team": 19,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       0,
       2,
@@ -26318,9 +26206,9 @@
     "tarjetas": 0,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Lesión en el aductor",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -26784,7 +26672,7 @@
     "media": 1.7,
     "clausula": null,
     "id_team": 19,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       "-",
       "-",
@@ -26806,9 +26694,9 @@
     "tarjetas": 0,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Lesión en los isquiotibiales",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -26995,7 +26883,7 @@
     "media": 4.3,
     "clausula": null,
     "id_team": 19,
-    "status": "five",
+    "status": null,
     "streak": [
       6,
       2,
@@ -27015,12 +26903,8 @@
     "partidos": 11,
     "goles": 0,
     "tarjetas": 5,
-    "lesionado": true,
-    "lesion": {
-      "category": "five",
-      "description": "Acumulación de tarjetas",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -27681,7 +27565,7 @@
     "valor": 1195000,
     "puntos_totales": 42,
     "media": 4.2,
-    "clausula": 4780000,
+    "clausula": null,
     "id_team": 19,
     "status": null,
     "streak": [
@@ -27696,21 +27580,21 @@
     "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/59534.png?version=20240817233448",
     "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png?version=",
     "valor_anterior": 1198000,
-    "clause_floor": 1195000,
-    "clause_multiplier": 4,
-    "clause_percentage": 300,
-    "clause_tier": 1,
+    "clause_floor": null,
+    "clause_multiplier": null,
+    "clause_percentage": null,
+    "clause_tier": null,
     "partidos": 10,
     "goles": 1,
     "tarjetas": 0,
     "lesionado": false,
     "lesion": null,
-    "owner_id": 15445440,
-    "owner_name": "Oscar",
+    "owner_id": null,
+    "owner_name": null,
     "owner_balance": null,
-    "en_mercado": true,
-    "market_id": 20056397023,
-    "market_price": 1198000,
+    "en_mercado": false,
+    "market_id": null,
+    "market_price": 1195000,
     "last_gameweek": 14,
     "puntos_ultimos_3": 13.0,
     "media_ultimos_3": 4.33,
@@ -27736,7 +27620,7 @@
     "fecha_valor_minimo": "6 sept 2026",
     "distancia_max_pct": -50.66,
     "rentabilidad_valor": 35.15,
-    "rentabilidad_clausula": 8.79
+    "rentabilidad_clausula": null
   },
   {
     "id": 11866,
@@ -28164,7 +28048,7 @@
     "media": 3.7,
     "clausula": null,
     "id_team": 20,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       "-",
       "-",
@@ -28186,9 +28070,9 @@
     "tarjetas": 3,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Molestias",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -28378,7 +28262,7 @@
     "media": 4,
     "clausula": null,
     "id_team": 20,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       4,
       7,
@@ -28400,9 +28284,9 @@
     "tarjetas": 4,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Esguince de rodilla",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -28785,6 +28669,60 @@
     "rentabilidad_clausula": null
   },
   {
+    "id": 5526533,
+    "slug": "cheikh-tidiane-thiam",
+    "href": null,
+    "nombre": "Cheikh Tidiane Thiam",
+    "equipo": "Villarreal",
+    "posicion": "MED",
+    "valor": 160000,
+    "puntos_totales": 0,
+    "media": 0,
+    "clausula": null,
+    "id_team": 20,
+    "status": null,
+    "streak": [
+      "-",
+      "-",
+      "-",
+      "-",
+      0
+    ],
+    "streak_sum": 0,
+    "isFavorite": 0,
+    "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/5526533.png?version=20261208084935",
+    "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/20.png?version=",
+    "valor_anterior": null,
+    "clause_floor": null,
+    "clause_multiplier": null,
+    "clause_percentage": null,
+    "clause_tier": null,
+    "partidos": 1,
+    "goles": 0,
+    "tarjetas": 0,
+    "lesionado": false,
+    "lesion": null,
+    "owner_id": null,
+    "owner_name": null,
+    "owner_balance": null,
+    "en_mercado": false,
+    "market_id": null,
+    "market_price": 160000,
+    "last_gameweek": 15,
+    "puntos_ultimos_3": 0.0,
+    "media_ultimos_3": 0.0,
+    "jornadas_ultimos_3": [
+      15
+    ],
+    "valor_maximo_historico": 160000.0,
+    "fecha_valor_maximo": "8 dic 2026",
+    "valor_minimo_historico": 160000.0,
+    "fecha_valor_minimo": "8 dic 2026",
+    "distancia_max_pct": 0.0,
+    "rentabilidad_valor": 0.0,
+    "rentabilidad_clausula": null
+  },
+  {
     "id": 33896,
     "slug": "ilias-akhomach",
     "href": null,
@@ -28796,7 +28734,7 @@
     "media": 4.2,
     "clausula": null,
     "id_team": 20,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       "-",
       "-",
@@ -28818,9 +28756,9 @@
     "tarjetas": 1,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Molestias",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -28941,7 +28879,7 @@
     "media": 1,
     "clausula": null,
     "id_team": 20,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -28961,12 +28899,8 @@
     "partidos": 1,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -29148,7 +29082,7 @@
     "valor": 6505000,
     "puntos_totales": 58,
     "media": 4.5,
-    "clausula": 9757500,
+    "clausula": null,
     "id_team": 20,
     "status": null,
     "streak": [
@@ -29163,21 +29097,21 @@
     "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/61092.png?version=20250201122704",
     "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/20.png?version=",
     "valor_anterior": 6430000,
-    "clause_floor": 6505000,
-    "clause_multiplier": 1.5,
-    "clause_percentage": 50,
-    "clause_tier": 3,
+    "clause_floor": null,
+    "clause_multiplier": null,
+    "clause_percentage": null,
+    "clause_tier": null,
     "partidos": 13,
     "goles": 2,
     "tarjetas": 3,
     "lesionado": false,
     "lesion": null,
-    "owner_id": 15445440,
-    "owner_name": "Oscar",
+    "owner_id": null,
+    "owner_name": null,
     "owner_balance": null,
-    "en_mercado": true,
-    "market_id": 20056396941,
-    "market_price": 6430000,
+    "en_mercado": false,
+    "market_id": null,
+    "market_price": 6505000,
     "last_gameweek": 15,
     "puntos_ultimos_3": 16.0,
     "media_ultimos_3": 5.33,
@@ -29206,7 +29140,7 @@
     "fecha_valor_minimo": "24 oct 2026",
     "distancia_max_pct": -42.81,
     "rentabilidad_valor": 8.92,
-    "rentabilidad_clausula": 5.94
+    "rentabilidad_clausula": null
   },
   {
     "id": 52189,
@@ -29706,7 +29640,7 @@
     "media": 0,
     "clausula": null,
     "id_team": 23,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -29726,12 +29660,8 @@
     "partidos": 0,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -29774,7 +29704,7 @@
     "valor": 1670000,
     "puntos_totales": 47,
     "media": 3.6,
-    "clausula": 2505000,
+    "clausula": null,
     "id_team": 23,
     "status": null,
     "streak": [
@@ -29789,21 +29719,21 @@
     "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/68716.png?version=20260323141411",
     "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/23.png?version=",
     "valor_anterior": 1658000,
-    "clause_floor": 1670000,
-    "clause_multiplier": 1.5,
-    "clause_percentage": 50,
-    "clause_tier": 1,
+    "clause_floor": null,
+    "clause_multiplier": null,
+    "clause_percentage": null,
+    "clause_tier": null,
     "partidos": 13,
     "goles": 2,
     "tarjetas": 1,
     "lesionado": false,
     "lesion": null,
-    "owner_id": 15445440,
-    "owner_name": "Oscar",
+    "owner_id": null,
+    "owner_name": null,
     "owner_balance": null,
-    "en_mercado": true,
-    "market_id": 20056396926,
-    "market_price": 1658000,
+    "en_mercado": false,
+    "market_id": null,
+    "market_price": 1670000,
     "last_gameweek": 15,
     "puntos_ultimos_3": 13.0,
     "media_ultimos_3": 4.33,
@@ -29829,7 +29759,7 @@
     "fecha_valor_minimo": "8 feb 2026",
     "distancia_max_pct": -41.91,
     "rentabilidad_valor": 28.14,
-    "rentabilidad_clausula": 18.76
+    "rentabilidad_clausula": null
   },
   {
     "id": 4947926,
@@ -30346,7 +30276,7 @@
     "lesionado": true,
     "lesion": {
       "category": "other",
-      "description": "No convocado",
+      "description": "Sanción disciplinaria 2/3",
       "duration": "Baja esta jornada"
     },
     "owner_id": null,
@@ -30948,7 +30878,7 @@
     "media": 2.9,
     "clausula": null,
     "id_team": 23,
-    "status": "other",
+    "status": null,
     "streak": [
       2,
       2,
@@ -30968,12 +30898,8 @@
     "partidos": 13,
     "goles": 0,
     "tarjetas": 2,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -31093,7 +31019,7 @@
     "media": 0,
     "clausula": null,
     "id_team": 23,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       "-",
       "-",
@@ -31115,9 +31041,9 @@
     "tarjetas": 0,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Molestias",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -31230,7 +31156,7 @@
     "media": 0,
     "clausula": null,
     "id_team": 23,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       "-",
       "-",
@@ -31252,9 +31178,9 @@
     "tarjetas": 0,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Molestias",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -31704,7 +31630,7 @@
     "media": 5.3,
     "clausula": null,
     "id_team": 48,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       2,
       "-",
@@ -31726,9 +31652,9 @@
     "tarjetas": 0,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Lesión en los isquiotibiales",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -31871,7 +31797,7 @@
     "owner_name": "Oscar",
     "owner_balance": null,
     "en_mercado": true,
-    "market_id": 20056396931,
+    "market_id": 20060581117,
     "market_price": 7447000,
     "last_gameweek": 15,
     "puntos_ultimos_3": 14.0,
@@ -33104,8 +33030,8 @@
     "owner_id": 15445440,
     "owner_name": "Oscar",
     "owner_balance": null,
-    "en_mercado": false,
-    "market_id": null,
+    "en_mercado": true,
+    "market_id": 20060581428,
     "market_price": 5104000,
     "last_gameweek": 15,
     "puntos_ultimos_3": 11.0,
@@ -33219,7 +33145,7 @@
     "media": 4.5,
     "clausula": null,
     "id_team": 50,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       "-",
       4,
@@ -33241,9 +33167,9 @@
     "tarjetas": 0,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Lesión en el triceps sural",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -33363,7 +33289,7 @@
     "media": 2.5,
     "clausula": null,
     "id_team": 50,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       4,
       2,
@@ -33385,9 +33311,9 @@
     "tarjetas": 3,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Lesión en el sóleo",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -33787,7 +33713,7 @@
     "media": 1.7,
     "clausula": null,
     "id_team": 50,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       "-",
       "-",
@@ -33809,9 +33735,9 @@
     "tarjetas": 1,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Esguince de rodilla",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -34478,7 +34404,7 @@
     "media": 4.2,
     "clausula": null,
     "id_team": 50,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       5,
       4,
@@ -34500,9 +34426,9 @@
     "tarjetas": 2,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Molestias",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -35033,7 +34959,7 @@
     "media": 0,
     "clausula": null,
     "id_team": 1490,
-    "status": "other",
+    "status": null,
     "streak": [
       "-",
       "-",
@@ -35053,12 +34979,8 @@
     "partidos": 0,
     "goles": 0,
     "tarjetas": 0,
-    "lesionado": true,
-    "lesion": {
-      "category": "other",
-      "description": "No convocado",
-      "duration": "Baja esta jornada"
-    },
+    "lesionado": false,
+    "lesion": null,
     "owner_id": null,
     "owner_name": null,
     "owner_balance": null,
@@ -36097,7 +36019,7 @@
     "valor": 4014000,
     "puntos_totales": 54,
     "media": 4.2,
-    "clausula": 6021000,
+    "clausula": null,
     "id_team": 1490,
     "status": null,
     "streak": [
@@ -36112,21 +36034,21 @@
     "photoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/27874.png?version=20260820222555",
     "teamLogoUrl": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1490.png?version=",
     "valor_anterior": 3934000,
-    "clause_floor": 4014000,
-    "clause_multiplier": 1.5,
-    "clause_percentage": 50,
-    "clause_tier": 2,
+    "clause_floor": null,
+    "clause_multiplier": null,
+    "clause_percentage": null,
+    "clause_tier": null,
     "partidos": 13,
     "goles": 1,
     "tarjetas": 2,
     "lesionado": false,
     "lesion": null,
-    "owner_id": 14606051,
-    "owner_name": "Ridaura",
+    "owner_id": null,
+    "owner_name": null,
     "owner_balance": null,
-    "en_mercado": true,
-    "market_id": 20052983985,
-    "market_price": 3934000,
+    "en_mercado": false,
+    "market_id": null,
+    "market_price": 4014000,
     "last_gameweek": 15,
     "puntos_ultimos_3": 13.0,
     "media_ultimos_3": 4.33,
@@ -36155,7 +36077,7 @@
     "fecha_valor_minimo": "13 jun 2026",
     "distancia_max_pct": -23.64,
     "rentabilidad_valor": 13.45,
-    "rentabilidad_clausula": 8.97
+    "rentabilidad_clausula": null
   },
   {
     "id": 70931,
@@ -36169,7 +36091,7 @@
     "media": 2.7,
     "clausula": null,
     "id_team": 1490,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       "-",
       "-",
@@ -36191,9 +36113,9 @@
     "tarjetas": 0,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Lesión muscular",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
@@ -36374,7 +36296,7 @@
     "media": 3.2,
     "clausula": null,
     "id_team": 1490,
-    "status": "injury",
+    "status": "doubt",
     "streak": [
       "-",
       "-",
@@ -36396,9 +36318,9 @@
     "tarjetas": 0,
     "lesionado": true,
     "lesion": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Rotura fibrilar",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "owner_id": null,
     "owner_name": null,
